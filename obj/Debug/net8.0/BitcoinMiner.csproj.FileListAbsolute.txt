@@ -1,0 +1,15 @@
+C:\Users\Quickode\Desktop\temp\rodradar-installation-script\bitcoinminer\bin\Debug\net8.0\BitcoinMiner.exe
+C:\Users\Quickode\Desktop\temp\rodradar-installation-script\bitcoinminer\bin\Debug\net8.0\BitcoinMiner.deps.json
+C:\Users\Quickode\Desktop\temp\rodradar-installation-script\bitcoinminer\bin\Debug\net8.0\BitcoinMiner.runtimeconfig.json
+C:\Users\Quickode\Desktop\temp\rodradar-installation-script\bitcoinminer\bin\Debug\net8.0\BitcoinMiner.dll
+C:\Users\Quickode\Desktop\temp\rodradar-installation-script\bitcoinminer\bin\Debug\net8.0\BitcoinMiner.pdb
+C:\Users\Quickode\Desktop\temp\rodradar-installation-script\bitcoinminer\obj\Debug\net8.0\BitcoinMiner.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Quickode\Desktop\temp\rodradar-installation-script\bitcoinminer\obj\Debug\net8.0\BitcoinMiner.AssemblyInfoInputs.cache
+C:\Users\Quickode\Desktop\temp\rodradar-installation-script\bitcoinminer\obj\Debug\net8.0\BitcoinMiner.AssemblyInfo.cs
+C:\Users\Quickode\Desktop\temp\rodradar-installation-script\bitcoinminer\obj\Debug\net8.0\BitcoinMiner.csproj.CoreCompileInputs.cache
+C:\Users\Quickode\Desktop\temp\rodradar-installation-script\bitcoinminer\obj\Debug\net8.0\BitcoinMiner.sourcelink.json
+C:\Users\Quickode\Desktop\temp\rodradar-installation-script\bitcoinminer\obj\Debug\net8.0\BitcoinMiner.dll
+C:\Users\Quickode\Desktop\temp\rodradar-installation-script\bitcoinminer\obj\Debug\net8.0\refint\BitcoinMiner.dll
+C:\Users\Quickode\Desktop\temp\rodradar-installation-script\bitcoinminer\obj\Debug\net8.0\BitcoinMiner.pdb
+C:\Users\Quickode\Desktop\temp\rodradar-installation-script\bitcoinminer\obj\Debug\net8.0\BitcoinMiner.genruntimeconfig.cache
+C:\Users\Quickode\Desktop\temp\rodradar-installation-script\bitcoinminer\obj\Debug\net8.0\ref\BitcoinMiner.dll
